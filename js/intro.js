@@ -34,7 +34,7 @@
     }
     if (!canSpeak) return later(dock, 4500);
     const u = new SpeechSynthesisUtterance(SITE.welcomeText);
-    u.lang = "en-US"; u.rate = 1; u.pitch = 10;
+    u.lang = "en-US"; u.rate = 1; u.pitch = 5;
     const voices = speechSynthesis.getVoices().filter(v => v.lang.startsWith("en"));
     u.voice = voices.find(v => /Google US|Ana|Zira|Samantha/.test(v.name)) || voices[0] || null;
     let started = false;

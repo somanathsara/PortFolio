@@ -13,13 +13,6 @@ Plain HTML, CSS and JavaScript. No build step, nothing to install.
 ## Run locally
 Double-click `index.html`. Or run `python -m http.server 8000` in this folder and open http://localhost:8000.
 
-## Fill in your details (js/data.js)
-- `name`, `email`, `education`, `achievements`
-- `github`, `linkedin`: full URLs starting with https://
-- Each project's `tech`, `repo` and `demo`. The Live Demo button appears only when `demo` is filled.
-- **Before publishing, set `showPlaceholders: false`.** Anything still empty is then hidden.
-
-Also put your name in the `<title>`, description and `og:title` lines of `index.html`, so search engines and link previews show it.
 
 ## Add a project
 Copy one `{ ... }` block inside `projects`, paste it, separate blocks with a comma, and edit it.

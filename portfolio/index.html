@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Developer Portfolio | Python &amp; Software Developer</title>
+  <meta name="description"
+    content="Portfolio of an aspiring software developer: projects in Python, C, Java and web technologies, hackathons and certificates.">
+  <meta property="og:title" content="Developer Portfolio">
+  <meta property="og:type" content="website">
+  <!-- <meta name="theme-color" content="#ffffff"> -->
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231746a2'/%3E%3Cpath d='M8 10l7 6-7 6M17 23h8' stroke='%23ffffff' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+  <link href="https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav-row">
+      <a href="#home" class="brand" data-name>Portfolio</a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" aria-label="Main">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a><a href="#education">Education</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="audio">
+        <button id="sound" class="icon-btn" aria-pressed="false" aria-label="Mute welcome voice"></button>
+        <button id="replay" class="icon-btn" aria-label="Replay welcome" title="Replay welcome">&#8635;</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero wrap">
+      <h1>Hi, I'm <span data-name>Somanath Sara</span></h1>
+      <p class="role">Aspiring Software Developer <span>|</span> Python Developer</p>
+      <p class="lead">I'm a passionate programmer with a strong interest in software development, problem-solving, and
+        building practical applications. I enjoy exploring new technologies, developing innovative projects, and
+        continuously improving my programming skills.</p>
+      <div class="row">
+        <a class="btn primary" href="#projects">View My Projects</a>
+        <a class="btn" data-link="resume" download>Download Resume</a>
+        <a class="icon-btn" data-link="github" aria-label="GitHub"></a>
+        <a class="icon-btn" data-link="linkedin" aria-label="LinkedIn"></a>
+      </div>
+    </section>
+
+    <section id="about" class="wrap split">
+      <h2>About me</h2>
+      <div class="prose">
+        <p>I'm an aspiring software developer with a passion for programming, problem-solving, and technology. I have
+          developed programming knowledge in C, Java, Python, and web technologies.</p>
+        <p>I enjoy exploring how software works, understanding computer science fundamentals, and developing practical
+          applications.</p>
+        <p>Through personal projects and hackathon participation, I continuously challenge myself to learn new
+          technologies, improve my technical abilities, and develop solutions to real-world problems.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="wrap">
+      <h2>Technical skills</h2>
+      <div class="skill-groups">
+        <article>
+          <h3>Programming languages</h3>
+          <ul class="skills">
+            <li><img src="assets/icons/c.svg" alt="" width="28" height="28">C</li>
+            <li><img src="assets/icons/java.svg" alt="" width="28" height="28">Java</li>
+            <li><img src="assets/icons/python.svg" alt="" width="28" height="28">Python</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Web technologies</h3>
+          <ul class="skills">
+            <li><img src="assets/icons/html5.svg" alt="" width="28" height="28">HTML5</li>
+            <li><img src="assets/icons/css3.svg" alt="" width="28" height="28">CSS3</li>
+            <li><img src="assets/icons/javascript.svg" alt="" width="28" height="28">JavaScript</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Computer science</h3>
+          <ul class="skills">
+            <li><i aria-hidden="true">{ }</i>Data Structures and Algorithms (DSA)</li>
+            <li><i aria-hidden="true">py</i>Core Python</li>
+            <li><i aria-hidden="true">?!</i>Problem Solving</li>
+            <li><i aria-hidden="true">&gt;_</i>Programming Fundamentals</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <h2>Projects</h2>
+        <div id="project-list"></div>
+      </div>
+    </section>
+
+    <section id="achievements" class="wrap">
+      <h2>Hackathons and achievements</h2>
+      <div id="achievement-list"></div>
+      <h3 class="sub">Certificates</h3>
+      <div class="grid three" id="certificate-list"></div>
+    </section>
+
+    <section id="education" class="wrap split">
+      <h2>Education</h2>
+      <ol class="timeline" id="education-list"></ol>
+    </section>
+
+    <section id="contact" class="wrap split">
+      <div>
+        <h2>Contact</h2>
+        <p class="muted">Have an internship, a freelance project or a question? Send a message.</p>
+        <p class="row">
+          <a class="icon-btn" data-link="email" aria-label="Email"></a>
+          <a class="icon-btn" data-link="github" aria-label="GitHub"></a>
+          <a class="icon-btn" data-link="linkedin" aria-label="LinkedIn"></a>
+        </p>
+        <p id="email-text" class="muted"></p>
+      </div>
+      <form id="contact-form" novalidate>
+        <label>Full Name<input name="name" autocomplete="name" required></label>
+        <label>Email Address<input name="email" type="email" autocomplete="email" required></label>
+        <label class="full">Subject<input name="subject" required></label>
+        <label class="full">Message<textarea name="message" rows="5" required></textarea></label>
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn primary">Send Message</button>
+        <p id="form-status" class="full" role="status"></p>
+      </form>
+      <!-- After 250 email regenrate a new web form & paste the code snippet here. -->
+      <!-- <form action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="d871ae3f-961e-4818-a306-5723c1a744b7">
+        <input type="text" name="name" required>
+        <input type="email" name="email" required>
+        <textarea name="message" required></textarea>
+        <button type="submit">Submit</button>
+      </form> -->
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <div><strong data-name>[YOUR NAME]</strong>
+        <p class="muted">Designed and Developed with Passion.</p>
+      </div>
+      <nav aria-label="Footer"><a href="#about">About</a><a href="#projects">Projects</a><a
+          href="#achievements">Achievements</a><a href="#contact">Contact</a></nav>
+      <div class="row">
+        <a class="icon-btn" data-link="github" aria-label="GitHub"></a>
+        <a class="icon-btn" data-link="linkedin" aria-label="LinkedIn"></a>
+        <a class="icon-btn" data-link="email" aria-label="Email"></a>
+      </div>
+      <p class="muted copy">&copy; <span id="year"></span> <span data-name></span></p>
+    </div>
+  </footer>
+
+  <!-- Welcome character (original artwork) -->
+  <div id="welcome" hidden>
+    <div class="bubble" id="bubble">
+      <p id="bubble-text"></p>
+      <button class="btn primary small" id="hear" hidden>Click to hear welcome</button>
+      <button class="close" id="dismiss" aria-label="Close welcome">&times;</button>
+    </div>
+    <svg class="dev" viewBox="0 0 240 250" role="img" aria-label="Cartoon developer wearing headphones, with a laptop">
+      <path d="M38 250c0-64 34-98 82-98s82 34 82 98z" fill="#2f6fe4" />
+      <path d="M94 156q26 30 52 0l-10-8h-32z" fill="#1d4fb0" />
+      <rect x="106" y="132" width="28" height="30" rx="10" fill="#d99a6c" />
+      <ellipse cx="120" cy="96" rx="49" ry="52" fill="#eeb185" />
+      <path d="M69 98C58 46 96 28 126 34c34-2 55 24 46 62-6-20-14-30-24-36-20 14-48 18-70 14q-7 9-9 24z"
+        fill="#241b2f" />
+      <g class="eyes" fill="#241b2f">
+        <circle cx="102" cy="100" r="5.5" />
+        <circle cx="140" cy="100" r="5.5" />
+      </g>
+      <path d="M93 87q9-6 18-1M131 86q9-5 18 1" stroke="#241b2f" stroke-width="3.5" fill="none"
+        stroke-linecap="round" />
+      <path class="mouth" d="M104 118q17 18 34 0z" fill="#fff" stroke="#8c3f37" stroke-width="3"
+        stroke-linejoin="round" />
+      <path d="M66 98C62 14 178 14 174 98" stroke="#173a7a" stroke-width="9" fill="none" />
+      <rect x="55" y="82" width="22" height="40" rx="11" fill="#5b9dff" />
+      <rect x="163" y="82" width="22" height="40" rx="11" fill="#5b9dff" />
+      <path d="M62 180h116l-8 64H70z" fill="#c9d4e8" />
+      <path d="M108 204l-10 9 10 9M132 204l10 9-10 9" stroke="#2f6fe4" stroke-width="4" fill="none" />
+      <rect x="46" y="240" width="148" height="10" rx="4" fill="#8e9cb8" />
+      <circle cx="62" cy="232" r="13" fill="#eeb185" />
+      <circle cx="178" cy="232" r="13" fill="#eeb185" />
+    </svg>
+  </div>
+
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-bar">
+      <h3 id="viewer-title"></h3><a id="viewer-open" target="_blank" rel="noopener">Open in new tab</a><button
+        class="close" aria-label="Close">&times;</button>
+    </div>
+    <div id="viewer-body"></div>
+  </dialog>
+  <div id="toast" role="status"></div>
+  <noscript>
+    <p class="wrap">Turn on JavaScript to see projects and certificates.</p>
+  </noscript>
+
+  <script src="js/data.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/scraping.js"></script>
+  <script src="js/intro.js"></script>
+</body>
+
+</html>
